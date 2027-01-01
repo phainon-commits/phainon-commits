@@ -1,0 +1,139 @@
+{
+  "schema_version": "1.0.0",
+  "owner": "phainon-commits",
+  "updated_utc": "2027-01-01T04:00:00Z",
+  "tracks": [
+    {
+      "id": "convex-geometry",
+      "title_en": "Convex Geometry (Moser's Worm & Lebesgue's Universal Cover)",
+      "title_zh": "凸几何（Moser 虫问题与 Lebesgue 万有覆盖）",
+      "doc": "tracks/convex-geometry.md",
+      "repositories": [
+        {
+          "name": "moser-worm-02457",
+          "url": "https://github.com/phainon-commits/moser-worm-02457",
+          "tier": "Tier 1",
+          "lean_version": "4.33.1",
+          "verified_run": "https://github.com/phainon-commits/moser-worm-02457/actions/runs/47329901383",
+          "verified_commit": "fc19d748",
+          "status": "archived-cited"
+        },
+        {
+          "name": "moser-worm-five-lower",
+          "url": "https://github.com/phainon-commits/moser-worm-five-lower",
+          "tier": "Tier 1",
+          "lean_version": "4.33.1",
+          "verified_run": "https://github.com/phainon-commits/moser-worm-five-lower/actions/runs/49518656365",
+          "verified_commit": "b1f68d71",
+          "status": "complete"
+        },
+        {
+          "name": "moser-worm-eleven-lower",
+          "url": "https://github.com/phainon-commits/moser-worm-eleven-lower",
+          "tier": "Tier 1",
+          "lean_version": "4.33.1",
+          "release": "v1.0.0",
+          "verified_run": "https://github.com/phainon-commits/moser-worm-eleven-lower/actions/runs/51515282136",
+          "verified_commit": "0147c7c9",
+          "status": "submission-ready"
+        },
+        {
+          "name": "lebesgue-universal-cover-499",
+          "url": "https://github.com/phainon-commits/lebesgue-universal-cover-499",
+          "tier": "Tier 1",
+          "lean_version": "4.33.1",
+          "verified_run": "https://github.com/phainon-commits/lebesgue-universal-cover-499/actions/runs/51877368216",
+          "verified_commit": "d5b2ecbd",
+          "status": "complete-with-active-extensions"
+        }
+      ]
+    },
+    {
+      "id": "kam-wiener",
+      "title_en": "KAM-Wiener Quantitative Response & Optimal Fourier Recovery",
+      "title_zh": "KAM-Wiener 定量响应与最优 Fourier 恢复",
+      "doc": "tracks/kam-wiener.md",
+      "repositories": [
+        {
+          "name": "kam-sharp-taylor-remainders",
+          "url": "https://github.com/phainon-commits/kam-sharp-taylor-remainders",
+          "tier": "Tier 2",
+          "release": "v1.0.0",
+          "verified_run": "https://github.com/phainon-commits/kam-sharp-taylor-remainders/actions/runs/51760513523",
+          "verified_commit": "8ac79b64",
+          "status": "released"
+        },
+        {
+          "name": "kam-optimal-fourier-recovery",
+          "url": "https://github.com/phainon-commits/kam-optimal-fourier-recovery",
+          "tier": "Tier 2",
+          "release": "v1.0.0",
+          "verified_run": "https://github.com/phainon-commits/kam-optimal-fourier-recovery/actions/runs/51762752347",
+          "verified_commit": "2dbfe2f8",
+          "status": "released"
+        },
+        {
+          "name": "kam-wiener-trilogy",
+          "url": "https://github.com/phainon-commits/kam-wiener-trilogy",
+          "tier": "Tier 1",
+          "lean_version": "4.33.1",
+          "release": "v1.0.0",
+          "verified_run": "https://github.com/phainon-commits/kam-wiener-trilogy/actions/runs/52112011913",
+          "verified_commit": "79e00325",
+          "status": "lean-complete-v2-pending"
+        }
+      ]
+    },
+    {
+      "id": "kam-hilbert",
+      "title_en": "Infinite-Dimensional Two-Channel Hamiltonian KAM",
+      "title_zh": "无穷维双通道哈密顿 KAM 理论",
+      "doc": "tracks/kam-hilbert.md",
+      "repositories": [
+        {
+          "name": "kam-hilbert-lean",
+          "url": "https://github.com/phainon-commits/kam-hilbert-lean",
+          "tier": "Tier 1 (core) / Tier 3 (monograph)",
+          "lean_version": "4.33.1",
+          "verified_run": "https://github.com/phainon-commits/kam-hilbert-lean/actions/runs/53082916684",
+          "verified_commit": "a6f6738a",
+          "status": "active"
+        }
+      ]
+    },
+    {
+      "id": "analytic-number-theory",
+      "title_en": "Constrained Zeta & Dyadic Analytic Number Theory",
+      "title_zh": "约束 ζ 与解析数论",
+      "doc": "tracks/analytic-number-theory.md",
+      "repositories": [
+        {
+          "name": "constrained-zeta-lean-verify",
+          "url": "https://github.com/phainon-commits/constrained-zeta-lean-verify",
+          "tier": "Tier 1",
+          "lean_version": "4.33.1",
+          "verified_run": "https://github.com/phainon-commits/constrained-zeta-lean-verify/actions/runs/51885181180",
+          "verified_commit": "fdd3899f",
+          "status": "main-verified-dyadic-active"
+        }
+      ]
+    },
+    {
+      "id": "combinatorics",
+      "title_en": "Combinatorics (Binary Periodic Words & Futurity Games)",
+      "title_zh": "组合数学（二元周期字与 Futurity 博弈）",
+      "doc": "tracks/combinatorics.md",
+      "repositories": [
+        {
+          "name": "futurity-block-optimality",
+          "url": "https://github.com/phainon-commits/futurity-block-optimality",
+          "tier": "Tier 1",
+          "lean_version": "4.28.0",
+          "verified_run": "https://github.com/phainon-commits/futurity-block-optimality/actions/runs/47109594954",
+          "verified_commit": "047a05bd",
+          "status": "complete"
+        }
+      ]
+    }
+  ]
+}
